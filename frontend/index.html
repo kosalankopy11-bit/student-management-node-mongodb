@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Management System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Student Management System</h1>
+    
+    <div class="main-layout">
+     
+      <div class="form-section">
+        <h2 id="form-title">Register New Student</h2>
+        <form id="student-form">
+          <div class="input-group">
+            <label>Student ID</label>
+            <input type="text" id="studentId" required>
+          </div>
+          <div class="input-group">
+            <label>Full Name</label>
+            <input type="text" id="fullName" required>
+          </div>
+          <div class="input-group">
+            <label>Age</label>
+            <input type="number" id="age" required>
+          </div>
+          <div class="input-group">
+            <label>Email</label>
+            <input type="email" id="email" required>
+          </div>
+          <div class="input-group">
+            <label>Course</label>
+            <input type="text" id="course" required>
+          </div>
+          <div class="input-group">
+            <label>Contact Number</label>
+            <input type="text" id="contactNumber" required>
+          </div>
+          <div class="input-group">
+            <label>Address</label>
+            <textarea id="address" rows="3" required></textarea>
+          </div>
+          <div class="form-buttons">
+            <button type="submit" id="submit-btn" class="btn btn-save">Save Student</button>
+            <button type="button" id="clear-btn" class="btn btn-clear">Clear Form</button>
+          </div>
+        </form>
+      </div>
+
+      
+        <h2>Student Records</h2>
+        <div class="search-box">
+          <input type="text" id="search-input" placeholder="Search by name, ID, or course...">
+        </div>
+        <div class="table-container">
+          <table>
+            <thead>
+              <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Course</th>
+                <th>Contact</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody id="student-table-body">
+              
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
